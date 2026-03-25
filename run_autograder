@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+cp /autograder/submission/inference.py /autograder/source/inference.py
+cp /autograder/submission/factorOperations.py /autograder/source/factorOperations.py
+cp /autograder/submission/bustersAgents.py /autograder/source/bustersAgents.py
+
+cd /autograder/source
+ 
+python3 autograder.py --gradescope-output true
+ 
+mkdir -p /autograder/results
+ 
+cp gradescope_response.json /autograder/results/results.json
+
+# Print the generated JSON file
+echo "Gradescope Response:"
+cat gradescope_response.json

@@ -1,0 +1,12 @@
+Starting on 3-25 at 13:42:46
+
+Question q1
+===========
+*** FAIL: Exception raised: module '__main__' has no attribute 'q1'
+*** 
+*** Traceback (most recent call last):
+***   File "/home/zspohlman/Desktop/AI_CLASS/assignment3/grading.py", line 80, in grade
+***     util.TimeoutFunction(getattr(gradingModule, q),1800)(self) # Call the question's function
+***                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+*** AttributeError: module '__main__' has no attribute 'q1'
+*** 
